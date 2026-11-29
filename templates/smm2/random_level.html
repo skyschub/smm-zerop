@@ -36,7 +36,7 @@
               <div class="image-container">
                 <img
                   alt="Level Thumbnail"
-                  data-src="https://tgrcode.com/mm2/level_thumbnail/{{ level.id }}"
+                  data-src="https://api.smm-uncleared.com/smm2/level_thumbnail/{{ level.id }}"
                   style="visibility: hidden;"
                   loading="lazy"
                 />
@@ -49,7 +49,7 @@
               </div>
             </div>
             <noscript>
-              <img alt="Level Thumbnail" src="https://tgrcode.com/mm2/level_thumbnail/{{ level.id }}" />
+              <img alt="Level Thumbnail" src="https://api.smm-uncleared.com/smm2/level_thumbnail/{{ level.id }}" />
             </noscript>
             <p>
               <span>{{ level.uploaded_at | datetimeformat(format="%Y-%m-%d") }}</span>
